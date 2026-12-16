@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>摄影集 · 任延海 | 郑州街头纪实与城市风光</title>
+<meta name="description" content="任延海，常驻郑州的街头纪实与城市风光摄影。不摆拍，等一个对的瞬间；跑几个早晨，等一场对的光。">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+  body { font-family: "Noto Sans SC", -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .serif { font-family: "Noto Serif SC", "Songti SC", serif; }
+  /* 照片占位块：全部换成真实照片后，这一段样式可以删掉 */
+  .ph {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: linear-gradient(135deg, #d4d4d8 0%, #a1a1aa 100%);
+    color: #3f3f46; text-align: center; padding: 0.75rem;
+  }
+  .ph span { font-size: 0.75rem; line-height: 1.2rem; }
+  .ph code { font-size: 0.7rem; opacity: .75; }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] .chev { transform: rotate(180deg); }
+</style>
+</head>
+<body class="bg-white text-neutral-800 antialiased">
+
+<!-- ===== 1. Header 导航栏 ===== -->
+<header class="sticky top-0 z-50 border-b border-neutral-200 bg-white/90 backdrop-blur">
+  <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+    <a href="#hero" class="serif text-lg font-bold tracking-wide">摄影集<span class="ml-2 align-middle text-xs font-normal tracking-normal text-neutral-500">任延海</span></a>
+    <nav class="hidden items-center gap-8 text-sm text-neutral-600 md:flex">
+      <a href="#works" class="hover:text-neutral-900">作品</a>
+      <a href="#services" class="hover:text-neutral-900">服务与价格</a>
+      <a href="#process" class="hover:text-neutral-900">怎么约</a>
+      <a href="#about" class="hover:text-neutral-900">关于我</a>
+      <a href="#faq" class="hover:text-neutral-900">常见问题</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="#booking" class="hidden text-sm text-neutral-600 hover:text-neutral-900 sm:inline">17303821543ryh</a>
+      <a href="#booking" class="rounded-full bg-amber-700 px-4 py-2 text-sm font-medium text-white hover:bg-amber-800">约拍</a>
+      <button id="menuBtn" class="md:hidden" aria-label="打开菜单">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden border-t border-neutral-200 bg-white md:hidden">
+    <div class="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-3 text-sm text-neutral-700">
+      <a href="#works" class="py-2">作品</a>
+      <a href="#services" class="py-2">服务与价格</a>
+      <a href="#process" class="py-2">怎么约</a>
+      <a href="#about" class="py-2">关于我</a>
+      <a href="#faq" class="py-2">常见问题</a>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 2. Hero 首屏 ===== -->
+<section id="hero" class="border-b border-neutral-200">
+  <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
+    <div class="grid items-center gap-10 md:grid-cols-2">
+      <div>
+        <p class="mb-4 inline-block rounded-full bg-amber-50 px-3 py-1 text-xs text-amber-800">街头纪实 · 城市风光 · 只用自然光</p>
+        <h1 class="serif text-3xl font-bold leading-snug text-neutral-900 sm:text-4xl lg:text-5xl">拍郑州的街，<br>和它天亮前的样子</h1>
+        <p class="mt-5 max-w-md text-base leading-relaxed text-neutral-600">街头纪实与城市风光。不摆拍，在街上等一个对的瞬间；早起几次，等一场对的光。每一张都能说出是在哪条街、几点拍的。</p>
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a href="#works" class="rounded-full bg-amber-700 px-7 py-3 text-sm font-medium text-white hover:bg-amber-800">先看作品</a>
+          <a href="#booking" class="rounded-full border border-neutral-300 px-7 py-3 text-sm font-medium text-neutral-700 hover:border-neutral-500">问档期与报价</a>
+        </div>
+        <p class="mt-6 text-sm text-neutral-500">常驻郑州，可去开封、洛阳及周边城市拍摄</p>
+      </div>
+      <!-- 首屏主图：替换为 images/01-hero.webp -->
+      <img src="images/01-hero.webp" alt="雨夜城市街头，撑伞走过的行人" loading="eager" class="aspect-[4/3] w-full overflow-hidden rounded-lg sm:aspect-[16/10] object-cover">
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. 作品分类 ===== -->
+<section id="categories" class="border-b border-neutral-200 bg-neutral-50">
+  <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+    <h2 class="serif text-2xl font-bold text-neutral-900 sm:text-3xl">拍什么</h2>
+    <p class="mt-3 text-sm text-neutral-600">两个方向，一个在街上等人，一个在天亮前等光。</p>
+    <div class="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
+      <a href="#works" class="group block">
+        <img src="images/02-street-cover.webp" alt="老巷子里骑车经过的人，午后斜光" loading="lazy" class="aspect-[4/3] overflow-hidden rounded-lg object-cover">
+        <h3 class="mt-4 text-lg font-medium text-neutral-900 group-hover:text-amber-800">街头纪实</h3>
+        <p class="mt-1 text-sm leading-relaxed text-neutral-600">巷子、夜市、早点摊、下雨的公交站。不安排人，站着等到那个瞬间自己发生。多数出黑白，少数保留夜景的灯色。</p>
+      </a>
+      <a href="#works" class="group block">
+        <img src="images/03-landscape-cover.webp" alt="蓝调时刻的城市高楼天际线" loading="lazy" class="aspect-[4/3] overflow-hidden rounded-lg object-cover">
+        <h3 class="mt-4 text-lg font-medium text-neutral-900 group-hover:text-amber-800">城市风光</h3>
+        <p class="mt-1 text-sm leading-relaxed text-neutral-600">日出前后、蓝调时刻、雨后的天际线。跑过几个早晨才等到一次云，可交付竖版海报尺寸，适合打印。</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. 精选作品 ===== -->
+<section id="works" class="border-b border-neutral-200">
+  <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h2 class="serif text-2xl font-bold text-neutral-900 sm:text-3xl">精选作品</h2>
+        <p class="mt-3 text-sm text-neutral-600">六组近期拍摄，三组街头、三组风光。同一行比例统一，点开看原图。</p>
+      </div>
+      <p class="text-sm text-neutral-500">共 6 组 · 每张都标了拍摄地点和时间</p>
+    </div>
+    <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <figure>
+        <img src="images/04-work-01.webp" alt="雨夜便利店门口撑伞站着的人" loading="lazy" class="aspect-[4/3] overflow-hidden rounded-lg object-cover">
+        <figcaption class="mt-2 text-sm text-neutral-600">金水区 · 雨夜，便利店门口的十分钟</figcaption>
+      </figure>
+      <figure>
+        <img src="images/05-work-02.webp" alt="夜市灯箱前低头忙活的摊主" loading="lazy" class="aspect-[4/3] overflow-hidden rounded-lg object-cover">
+        <figcaption class="mt-2 text-sm text-neutral-600">管城区 · 灯箱当主光，晚上八点</figcaption>
+      </figure>
+      <figure>
+        <img src="images/06-work-03.webp" alt="待拆老楼走廊里斜切进来的阳光" loading="lazy" class="aspect-[4/3] overflow-hidden rounded-lg object-cover">
+        <figcaption class="mt-2 text-sm text-neutral-600">二七区 · 一栋待拆的老楼，午后斜光</figcaption>
+      </figure>
+      <figure>
+        <img src="images/07-work-04.webp" alt="清晨山脊上的云海与第一道光" loading="lazy" class="aspect-[4/3] overflow-hidden rounded-lg object-cover">
+        <figcaption class="mt-2 text-sm text-neutral-600">登封 · 早上六点，第一道侧面光</figcaption>
+      </figure>
+      <figure>
+        <img src="images/08-work-05.webp" alt="日落后城市天际线与水面倒影" loading="lazy" class="aspect-[4/3] overflow-hidden rounded-lg object-cover">
+        <figcaption class="mt-2 text-sm text-neutral-600">郑东新区 · 日落后十八分钟</figcaption>
+      </figure>
+      <figure>
+        <img src="images/09-work-06.webp" alt="雨后马路上的灯光倒影与行人" loading="lazy" class="aspect-[4/3] overflow-hidden rounded-lg object-cover">
+        <figcaption class="mt-2 text-sm text-neutral-600">中原区 · 一场雨停之后的马路</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. 服务与套餐 ===== -->
+<section id="services" class="border-b border-neutral-200 bg-neutral-50">
+  <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+    <h2 class="serif text-2xl font-bold text-neutral-900 sm:text-3xl">服务与价格</h2>
+    <p class="mt-3 text-sm text-neutral-600">三档按拍摄时长和交付量区分，报价已含后期与全部成片。</p>
+    <div class="mt-8 grid grid-cols-1 gap-4 lg:grid-cols-3">
+      <div class="flex flex-col rounded-lg border border-neutral-200 bg-white p-6">
+        <h3 class="text-base font-medium text-neutral-900">街头漫步</h3>
+        <p class="mt-2 text-sm text-neutral-600">跟着我走一条街，拍你在这条街上的样子。</p>
+        <p class="mt-5 text-2xl font-bold text-neutral-900">¥ 199<span class="ml-1 text-xs font-normal text-neutral-500">起</span></p>
+        <ul class="mt-5 space-y-2 text-sm text-neutral-600">
+          <li>· 拍摄 1 小时，1 条路线</li>
+          <li>· 成片 12 张，精修 4 张</li>
+          <li>· 3 天交付，含全部成片</li>
+        </ul>
+        <a href="#booking" class="mt-6 rounded-full border border-neutral-300 px-5 py-2.5 text-center text-sm font-medium text-neutral-700 hover:border-neutral-500">问这档</a>
+      </div>
+      <div class="relative flex flex-col rounded-lg border-2 border-amber-700 bg-white p-6">
+        <span class="absolute -top-3 left-6 rounded-full bg-amber-700 px-3 py-1 text-xs text-white">最多人选</span>
+        <h3 class="text-base font-medium text-neutral-900">半日扫街</h3>
+        <p class="mt-2 text-sm text-neutral-600">从下午走到天黑，前后两种光都拍到。</p>
+        <p class="mt-5 text-2xl font-bold text-neutral-900">¥ 459<span class="ml-1 text-xs font-normal text-neutral-500">起</span></p>
+        <ul class="mt-5 space-y-2 text-sm text-neutral-600">
+          <li>· 拍摄 3 小时，2 条路线</li>
+          <li>· 成片 30 张，精修 10 张</li>
+          <li>· 5 天交付，含全部成片</li>
+        </ul>
+        <a href="#booking" class="mt-6 rounded-full bg-amber-700 px-5 py-2.5 text-center text-sm font-medium text-white hover:bg-amber-800">约这一档</a>
+      </div>
+      <div class="flex flex-col rounded-lg border border-neutral-200 bg-white p-6">
+        <h3 class="text-base font-medium text-neutral-900">风光专程</h3>
+        <p class="mt-2 text-sm text-neutral-600">为一个机位跑一次，赶日出或蓝调时刻。</p>
+        <p class="mt-5 text-2xl font-bold text-neutral-900">¥ 699<span class="ml-1 text-xs font-normal text-neutral-500">起</span></p>
+        <ul class="mt-5 space-y-2 text-sm text-neutral-600">
+          <li>· 两个时段：日出前与日落后</li>
+          <li>· 成片 20 张，精修 8 张</li>
+          <li>· 7 天交付，含选点与天气备选日</li>
+        </ul>
+        <a href="#booking" class="mt-6 rounded-full border border-neutral-300 px-5 py-2.5 text-center text-sm font-medium text-neutral-700 hover:border-neutral-500">问这档</a>
+      </div>
+    </div>
+    <p class="mt-5 text-sm text-neutral-500">外地拍摄按天加收交通与住宿；照片用于商业宣传、印刷、包装的，另签授权，报价单里单独列出。</p>
+  </div>
+</section>
+
+<!-- ===== 6. 怎么约 ===== -->
+<section id="process" class="border-b border-neutral-200">
+  <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+    <h2 class="serif text-2xl font-bold text-neutral-900 sm:text-3xl">怎么约</h2>
+    <p class="mt-3 text-sm text-neutral-600">四步，从定路线到拿到照片，通常一周内走完。</p>
+    <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <p class="text-sm font-bold text-amber-700">01</p>
+        <h3 class="mt-2 text-base font-medium text-neutral-900">定路线</h3>
+        <p class="mt-1 text-sm text-neutral-600">说清拍街头还是风光、能起多早，我给三条候选路线和光线时间。</p>
+      </div>
+      <div>
+        <p class="text-sm font-bold text-amber-700">02</p>
+        <h3 class="mt-2 text-base font-medium text-neutral-900">定档期</h3>
+        <p class="mt-1 text-sm text-neutral-600">确认时段和套餐，收定金锁档；风光档期留一个天气备选日。</p>
+      </div>
+      <div>
+        <p class="text-sm font-bold text-amber-700">03</p>
+        <h3 class="mt-2 text-base font-medium text-neutral-900">拍摄</h3>
+        <p class="mt-1 text-sm text-neutral-600">按约定时长走路线，街头不催、风光等光，拍到你觉得够为止。</p>
+      </div>
+      <div>
+        <p class="text-sm font-bold text-amber-700">04</p>
+        <h3 class="mt-2 text-base font-medium text-neutral-900">选片交付</h3>
+        <p class="mt-1 text-sm text-neutral-600">先给精修，再给全部成片，网盘链接和网页相册都能取。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. 关于我 ===== -->
+<section id="about" class="border-b border-neutral-200 bg-neutral-50">
+  <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+    <div class="grid items-center gap-10 md:grid-cols-2">
+      <img src="images/10-about.webp" alt="举着相机站在街口取景的摄影师" loading="lazy" class="aspect-[4/5] w-full overflow-hidden rounded-lg object-cover">
+      <div>
+        <h2 class="serif text-2xl font-bold text-neutral-900 sm:text-3xl">关于我</h2>
+        <p class="mt-4 text-base leading-relaxed text-neutral-600">我叫任延海，在郑州拍街头和城市风光。习惯先在一条街上走两遍，看光从哪边来、人往哪边走，再决定站哪儿等。</p>
+        <p class="mt-3 text-base leading-relaxed text-neutral-600">街头大多用一台机身配 28mm 定焦，走近了拍，尽量不打扰人；风光用变焦和长焦，加一支三脚架，为一个机位可以跑三个早上。</p>
+        <p class="mt-3 text-base leading-relaxed text-neutral-600">雨天、阴天、大风天都照拍，好天气不一定出好片。</p>
+        <div class="mt-6 flex flex-wrap gap-2 text-xs text-neutral-600">
+          <span class="rounded-full bg-white px-3 py-1">街头纪实</span>
+          <span class="rounded-full bg-white px-3 py-1">城市风光</span>
+          <span class="rounded-full bg-white px-3 py-1">黑白与夜景</span>
+          <span class="rounded-full bg-white px-3 py-1">可外地拍摄</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. 预约 CTA ===== -->
+<section id="booking" class="bg-neutral-900">
+  <div class="mx-auto max-w-6xl px-4 py-16 text-center sm:px-6 sm:py-20">
+    <h2 class="serif text-2xl font-bold text-white sm:text-3xl">本月还有 3 个清晨、2 个傍晚可以约</h2>
+    <p class="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-neutral-300">告诉我想拍街头还是风光、能起多早，我当天回复路线和光线时间，先到先锁档。不确定拍什么也可以先聊，不收费。</p>
+    <a href="mailto:3347639577@qq.com" class="mt-8 inline-block rounded-full bg-amber-600 px-8 py-3.5 text-sm font-medium text-white hover:bg-amber-500">加微信约拍：17303821543ryh</a>
+    <p class="mt-4 text-xs text-neutral-400">工作日 2 小时内回复 · 邮箱 <a href="mailto:3347639577@qq.com" class="underline underline-offset-2">3347639577@qq.com</a></p>
+  </div>
+</section>
+
+<!-- ===== 9. 常见问题 ===== -->
+<section id="faq" class="border-b border-neutral-200">
+  <div class="mx-auto max-w-3xl px-4 py-14 sm:px-6">
+    <h2 class="serif text-2xl font-bold text-neutral-900 sm:text-3xl">常见问题</h2>
+    <div class="mt-8 divide-y divide-neutral-200 border-y border-neutral-200">
+      <details class="group py-4">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base text-neutral-900">给不给原片？</span>
+          <svg class="chev h-4 w-4 shrink-0 text-neutral-500 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-neutral-600">给。每档都含全部成片，只剔除废片和连拍，不藏好照片。</p>
+      </details>
+      <details class="group py-4">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base text-neutral-900">街头拍摄会拍到别人吗？</span>
+          <svg class="chev h-4 w-4 shrink-0 text-neutral-500 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-neutral-600">会，街头本来就有行人。正脸且可识别的路人，用于展示前会尽量取得同意，拿不到同意就选背影、侧脸或剪影；你要求不出现路人，我就换机位。</p>
+      </details>
+      <details class="group py-4">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base text-neutral-900">风光拍摄遇到阴天怎么办？</span>
+          <svg class="chev h-4 w-4 shrink-0 text-neutral-500 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-neutral-600">风光档期自带一个天气备选日，阴天顺延不收费用。急着要片的也可以改拍街头，雨天的街反而好拍。</p>
+      </details>
+      <details class="group py-4">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base text-neutral-900">多久能拿到照片？</span>
+          <svg class="chev h-4 w-4 shrink-0 text-neutral-500 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-neutral-600">街头漫步 3 天、半日扫街 5 天、风光专程 7 天。先给精修，全部成片在同一周内给完。</p>
+      </details>
+      <details class="group py-4">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base text-neutral-900">照片能商用吗？</span>
+          <svg class="chev h-4 w-4 shrink-0 text-neutral-500 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-neutral-600">个人使用不限。广告、店铺宣传、印刷品、包装这类用途需要单独授权，范围和使用期限写在授权单里，价格单独报。</p>
+      </details>
+      <details class="group py-4">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="text-base text-neutral-900">照片会放到你的作品集里吗？</span>
+          <svg class="chev h-4 w-4 shrink-0 text-neutral-500 transition-transform" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <p class="mt-3 text-sm leading-relaxed text-neutral-600">会先问你。你同意才用，只用带角标的低分辨率版本；不同意就一张都不放，撤下在两个工作日内完成。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. 版权说明 ===== -->
+<section id="copyright" class="bg-neutral-50">
+  <div class="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+    <h2 class="serif text-xl font-bold text-neutral-900">关于这些照片</h2>
+    <p class="mt-4 text-sm leading-relaxed text-neutral-600">本站作品均由本人拍摄并持有版权，画面中可识别的路人已尽可能取得同意，拿不到同意的采用背影、侧脸或剪影。个人浏览、转发不受限；转载、二创需署名并附原文链接；商业使用须取得书面授权。网页图片为压缩版并带角标水印，高清原图仅向客户交付。</p>
+    <a href="copyright.html" class="mt-4 inline-block text-sm font-medium text-amber-800 underline underline-offset-4 hover:text-amber-900">查看完整的版权与授权说明</a>
+  </div>
+</section>
+
+<!-- ===== 11. Footer 页脚 ===== -->
+<footer class="border-t border-neutral-200 bg-white">
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+    <div class="grid grid-cols-2 gap-8 sm:grid-cols-4">
+      <div class="col-span-2 sm:col-span-1">
+        <p class="serif text-base font-bold text-neutral-900">摄影集</p>
+        <p class="mt-3 text-sm leading-relaxed text-neutral-600">任延海 · 街头纪实与城市风光<br>常驻郑州，可外地拍摄</p>
+      </div>
+      <div>
+        <p class="text-sm font-medium text-neutral-900">作品</p>
+        <ul class="mt-3 space-y-2 text-sm text-neutral-600">
+          <li><a href="#categories" class="hover:text-neutral-900">拍摄方向</a></li>
+          <li><a href="#works" class="hover:text-neutral-900">精选作品</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-sm font-medium text-neutral-900">服务</p>
+        <ul class="mt-3 space-y-2 text-sm text-neutral-600">
+          <li><a href="#services" class="hover:text-neutral-900">套餐与价格</a></li>
+          <li><a href="#process" class="hover:text-neutral-900">怎么约</a></li>
+          <li><a href="#faq" class="hover:text-neutral-900">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-sm font-medium text-neutral-900">法务与联系</p>
+        <ul class="mt-3 space-y-2 text-sm text-neutral-600">
+          <li><a href="copyright.html" class="hover:text-neutral-900">版权与授权说明</a></li>
+          <li><a href="privacy.html" class="hover:text-neutral-900">隐私政策</a></li>
+          <li><a href="#booking" class="hover:text-neutral-900">微信 17303821543ryh</a></li>
+          <li><a href="mailto:3347639577@qq.com" class="hover:text-neutral-900">3347639577@qq.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-10 flex flex-col gap-2 border-t border-neutral-200 pt-6 text-xs text-neutral-500 sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 摄影集 · 任延海 · 保留所有权利</p>
+      <p>本站为课程实训作品 · 郑州</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  var btn = document.getElementById('menuBtn');
+  var menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', function () {
+    menu.classList.toggle('hidden');
+  });
+  menu.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { menu.classList.add('hidden'); });
+  });
+</script>
+</body>
+</html>
